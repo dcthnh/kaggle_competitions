@@ -1,1 +1,1 @@
-# kaggle_competitions
+This repository will contain all the code for my kaggle competitions entries.
